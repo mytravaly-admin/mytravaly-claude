@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mytravaly": {
+      "type": "http",
+      "url": "https://mcp.mytravaly.in/mcp"
+    }
+  }
+}

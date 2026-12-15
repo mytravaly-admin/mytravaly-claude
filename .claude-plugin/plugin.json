@@ -1,0 +1,15 @@
+{
+  "name": "mytravaly",
+  "displayName": "MyTravaly",
+  "version": "0.1.0",
+  "description": "Search available hotels, homestays, resorts and other stays near any place worldwide with MyTravaly, compare total stay prices, and get booking links.",
+  "author": {
+    "name": "MyTravaly",
+    "url": "https://www.mytravaly.in/"
+  },
+  "homepage": "https://www.mytravaly.in/",
+  "keywords": ["travel", "hotels", "homestays", "worldwide", "booking"],
+  "repository": "https://github.com/mytravaly-admin/mytravaly-claude",
+  "privacyPolicyUrl": "https://www.mytravaly.in/privacy-policy",
+  "license": "MIT"
+}
